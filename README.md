@@ -4,6 +4,10 @@
 
 **주요 기술** Java 21 · Spring Boot 3.3 · MyBatis · MySQL · Redis · Flutter
 
+## 서비스 화면
+
+<table><tr><td align="center"><strong>수입·지출 입력</strong></td><td align="center"><strong>가계부 요약</strong></td></tr><tr><td><img src="images/entry.jpg" alt="수입과 지출 입력 화면" width="360"></td><td><img src="images/summary.jpg" alt="가계부 요약 화면" width="360"></td></tr></table>
+
 ## 주요 기능
 
 - 개인 가계부와 공동 가계부의 거래 내역 관리
